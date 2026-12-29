@@ -1,0 +1,82 @@
+# Variables in Java
+
+Last updated: 22 Dec 2026
+
+Variables in [Java](https://www.geeksforgeeks.org/java/java/) are named storage locations that hold data during program execution. Each variable has a type that determines the values it can hold and the operations that can be performed on it.
+
+- Variables can be accessed and updated throughout their scope, subject to language rules.
+- Local variables must be assigned a value before they are used.
+
+**Example:** Declaring, initializing, accessing, and updating variables in Java.
+
+```java
+class Geeks {
+    public static void main(String[] args) {
+        // Declaring and initializing variables
+        int age = 25;
+        String name = "GeeksforGeeks";
+        double salary = 50000.50;
+
+        // Accessing variables
+        System.out.println("Age: " + age);
+        System.out.println("Name: " + name);
+        System.out.println("Salary: " + salary);
+
+        // Updating a variable
+        age = 26;
+        System.out.println("Updated Age: " + age);
+    }
+}
+```
+
+**Output**
+
+```text
+Age: 25
+Name: GeeksforGeeks
+Salary: 50000.5
+Updated Age: 26
+```
+
+**Explanation:**
+
+- `age`, `name`, and `salary` are variables of different data types.
+- `System.out.println()` displays the values of the variables.
+- The assignment operator (`=`) updates `age` from `25` to `26`.
+
+## Declaration
+
+A declaration introduces a variable and specifies its type and name:
+
+```java
+dataType variableName;
+```
+
+For example, `int count;` declares a variable named `count` that can hold an `int` value.
+
+## Initialization
+
+Initialization gives a variable its first value. You can initialize a variable when you declare it:
+
+```java
+dataType variableName = value;
+```
+
+For example, `int age = 20;` declares `age` and initializes it to `20`. If you declare a local variable separately, assign it a value before reading it:
+
+```java
+int age;
+age = 25;
+System.out.println(age);
+```
+
+## Naming Rules for Java Variables
+
+- Variable names can contain Unicode letters, digits, underscores (`_`), and dollar signs (`$`), subject to Java identifier rules.
+- Variable names can start with a letter, an underscore (`_`), or a dollar sign (`$`), but cannot start with a digit.
+- Reserved keywords such as `int`, `class`, and `if` cannot be used as variable names.
+- Variable names are case-sensitive, so `age` and `Age` are different names.
+- Names cannot contain spaces.
+- A single underscore (`_`) cannot be used as a variable name in Java 9 and later.
+
+> **Note:** Use meaningful variable names and follow the camelCase naming convention, such as `studentName`, `totalMarks`, and `employeeSalary`.

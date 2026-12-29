@@ -89,3 +89,47 @@ public class HelloWorld {
 ## JDK vs JRE vs JVM
 
 See the separate [JDK vs JRE vs JVM notes](topics/JDK_Vs_JRE_Vs_JVM.md).
+
+## Input and Output in Java
+
+See the separate [Input and Output in Java notes](topics/Input_and_Output_in_Java.md).
+
+## Identifiers in Java
+
+See the separate [Identifiers in Java notes](topics/Identifiers_in_Java.md).
+
+## Keywords in Java
+
+See the separate [Keywords in Java notes](topics/Keywords_in_Java.md).
+
+## Variables in Java
+
+See the separate [Variables in Java notes](topics/Variables_in_Java.md).
+
+## Data Types in Java
+
+See the separate [Data Types in Java notes](topics/Data_Types_in_Java.md).
+
+## Wrapper Classes in Java
+
+See the separate [Wrapper Classes in Java notes](topics/Wrapper_Classes_in_Java.md).
+
+## Operators in Java
+
+See the separate [Operators in Java notes](topics/Operators_in_Java.md).
+
+## Type Conversion in Java
+
+See the separate [Type Conversion in Java notes](topics/Type_Conversion_in_Java.md).
+
+## Decision Making in Java
+
+See the separate [Decision Making in Java notes](topics/Decision_Making_in_Java.md).
+
+## Loops in Java
+
+See the separate [Loops in Java notes](topics/Loops_in_Java.md).
+
+## Jump Statements in Java
+
+See the separate [Jump Statements in Java notes](topics/Jump_Statements_in_Java.md).
